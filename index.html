@@ -170,8 +170,8 @@ footer .aviso{font-size:12px;line-height:1.6;opacity:.65;font-weight:500}
     <div class="t">Três sabores<br>pra conhecer</div>
     <div class="flavors">
       <button class="active" data-flavor="trad" aria-label="Tradicional"><img src="assets/pote-tradicional.png" alt=""></button>
-      <button data-flavor="mor" aria-label="Morango"><img src="assets/pote-morango.png" alt=""></button>
-      <button data-flavor="pist" aria-label="Pistache"><img src="assets/pote-pistache.png" alt=""></button>
+      <button data-flavor="mor" aria-label="Morango"><img src="assets/pote-morango-v2.png" alt=""></button>
+      <button data-flavor="pist" aria-label="Pistache"><img src="assets/pote-pistache-v2.png" alt=""></button>
     </div>
   </div>
 
@@ -230,14 +230,14 @@ footer .aviso{font-size:12px;line-height:1.6;opacity:.65;font-weight:500}
         <div class="tag">Linha Clássica</div>
         <h3>Morango</h3>
         <p>Creme de grego com morango de verdade. Doce na medida, sem enjoar.</p>
-        <div class="potbox"><img src="assets/pote-morango.png" alt="Vigor Grego Morango"></div>
+        <div class="potbox"><img src="assets/pote-morango-v2.png" alt="Vigor Grego Morango"></div>
       </article>
       <article class="card c-pist reveal" data-cat="zeros" data-name="Pistache Zero">
         <button class="add" data-add="Pistache Zero" aria-label="Adicionar Pistache Zero">+</button>
         <div class="tag">Linha Zero</div>
         <h3>Pistache</h3>
         <p>Pistache com zero açúcar adicionado. Sofisticado sem pesar.</p>
-        <div class="potbox"><img src="assets/pote-pistache.png" alt="Vigor Grego Pistache"></div>
+        <div class="potbox"><img src="assets/pote-pistache-v2.png" alt="Vigor Grego Pistache"></div>
       </article>
     </div>
   </div>
@@ -343,9 +343,9 @@ document.querySelectorAll('.reveal').forEach(el => {
 const FLAVORS = {
   trad: { theme:'#1B39A0', dark:'#12275E', pot:'assets/pote-tradicional.png', kicker:'VIGOR GREGO · 100 G',
           title:'Tradicional<br>Puro e<br>Cremoso', desc:'O clássico de casa. Grosso, cremoso e pronto pra qualquer combinação.' },
-  mor:  { theme:'#C9335B', dark:'#7E1E3C', pot:'assets/pote-morango.png', kicker:'VIGOR GREGO · MORANGO',
+  mor:  { theme:'#C9335B', dark:'#7E1E3C', pot:'assets/pote-morango-v2.png', kicker:'VIGOR GREGO · MORANGO',
           title:'Morango<br>Doce na<br>Medida', desc:'Grego cremoso com morango de verdade. Fresco, leve e sem enjoar.' },
-  pist: { theme:'#5F7D33', dark:'#37491C', pot:'assets/pote-pistache.png', kicker:'VIGOR GREGO · PISTACHE ZERO',
+  pist: { theme:'#5F7D33', dark:'#37491C', pot:'assets/pote-pistache-v2.png', kicker:'VIGOR GREGO · PISTACHE ZERO',
           title:'Pistache<br>Zero<br>Açúcar', desc:'Pistache de verdade, zero açúcar adicionado. Sofisticado sem pesar.' }
 };
 document.querySelectorAll('.flavors button').forEach(btn => {
